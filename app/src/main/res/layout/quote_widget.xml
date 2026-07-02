@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="6dp">
+
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="قَالَ أَمِيرُ الْمُؤْمِنِينَ عَلِيٌّ ﴿؏﴾"
+            android:textColor="#E2C391"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/widget_quote_text"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="سِيرَةُ الْمَرْءِ تُنْبِئُ عَنْ سَرِيرَتِهِ."
+            android:textColor="#FFFDD0"
+            android:textSize="13sp"
+            android:textColorHighlight="#E2C391"
+            android:lineSpacingMultiplier="1.2"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/widget_footer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❖ النور المبين - تتجدد كل ساعة تلقائياً ❖"
+            android:textColor="#8F8F9F"
+            android:textSize="9sp"
+            android:layout_marginTop="4dp"
+            android:gravity="center" />
+    </LinearLayout>
+</RelativeLayout>

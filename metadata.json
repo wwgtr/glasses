@@ -1,0 +1,6 @@
+{
+  "name": "روافد الحكمة",
+  "description": "تطبيق إسلامي وتصميم آيفون لعرض حكم ومقولات الإمام علي عليه السلام، مع البحث، ومشاركة القصص كصور عالية الدقة، ونمط القراءة الليلي وتخصيص الخطوط والإشعارات اليومية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
